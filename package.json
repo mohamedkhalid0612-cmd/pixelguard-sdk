@@ -1,0 +1,16 @@
+{
+  "name": "pixelguard-sdk",
+  "version": "1.0.0",
+  "description": "Connects a website to PixelGuard with one command: it adds one line to your pages.",
+  "keywords": ["pixelguard", "visual-regression", "screenshots", "monitoring", "website"],
+  "license": "MIT",
+  "author": "The PixelGuard authors",
+  "repository": { "type": "git", "url": "git+https://github.com/mohamedkhalid0612-cmd/pixelguard-sdk.git" },
+  "homepage": "https://github.com/mohamedkhalid0612-cmd/pixelguard-sdk#readme",
+  "bugs": { "url": "https://github.com/mohamedkhalid0612-cmd/pixelguard-sdk/issues" },
+  "type": "module",
+  "bin": { "pixelguard-sdk": "bin/pixelguard-sdk.js" },
+  "files": ["bin", "lib"],
+  "engines": { "node": ">=18.3" },
+  "scripts": { "test": "node --test" }
+}
